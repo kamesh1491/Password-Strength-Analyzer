@@ -1,0 +1,35 @@
+=========================================
+      PASSWORD SECURITY REPORT
+=========================================
+
+Date : 29-06-2026
+Time : 11:56:38 PM
+
+Password : ************
+SHA-256 Hash : 2b217fd26f0506d7cfe87e08483838fe8bf130ce6b3a987d94adfd3d043454a5
+
+Score : 80
+Strength : Strong
+Entropy : 73.05 bits
+
+Password Statistics
+------------------------------
+Length : 12
+Uppercase Letters : 0
+Lowercase Letters : 8
+Digits : 3
+Special Characters : 1
+
+Dictionary Attack
+------------------------------
+Status : Password Not Found
+
+Brute Force Estimation
+------------------------------
+Moderate
+
+Password Suggestions
+------------------------------
+- Add at least one uppercase letter.
+
+=========================================
